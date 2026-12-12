@@ -1,4 +1,4 @@
-The Context pill above the chat composer opens a summary of the original objective, current focus, progress, decisions and open questions. Read it in a dialog, the Explorer sidebar, a main tab or a popover. A desktop hover preview and an optional inline card share the same summary.
+The Context pill above the chat composer opens a summary of the original objective, current focus, progress, decisions and open questions. Read it in a dialog, the Explorer sidebar, a main tab or a popover. Explorer follows the focused chat as you switch tabs. On desktop, hover for the original objective and next open item. An optional inline summary shows the latest focus at the end of the conversation. Expand it to see the full card.
 
 ## Setup
 

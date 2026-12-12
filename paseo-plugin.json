@@ -8,6 +8,8 @@
   "icon": "assets/icon.png",
   "media": [
     "assets/context.png",
-    "assets/sidebar.png"
+    "assets/sidebar.png",
+    "assets/inline-hover.png",
+    "assets/settings.png"
   ]
 }
