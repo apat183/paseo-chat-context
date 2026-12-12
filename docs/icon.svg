@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <title>Chat Context for Paseo</title>
+  <defs>
+    <linearGradient id="base" x1="0.25" y1="0" x2="0.7" y2="1">
+      <stop stop-color="#32295D"/><stop offset="1" stop-color="#14152f"/>
+    </linearGradient>
+    <linearGradient id="color" gradientUnits="userSpaceOnUse" x1="393" y1="80" x2="233" y2="346">
+      <stop stop-color="#b6adff"/><stop offset="1" stop-color="#9784ff"/>
+    </linearGradient>
+    <radialGradient id="light" cx="0.92" cy="0.08" r="0.72">
+      <stop stop-color="#ba9dff" stop-opacity=".28"/><stop offset="1" stop-color="#ba9dff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="512" height="512" rx="120" fill="url(#base)"/>
+  <rect x="3" y="3" width="506" height="506" rx="117" fill="url(#light)" stroke="white" stroke-opacity=".1" stroke-width="6"/>
+    <path d="M282 97H159Q85 97 85 171V290Q85 359 155 359H161V420Q161 441 180 427L271 359H352Q427 359 427 284V232" fill="none" stroke="#f8faff" stroke-width="36" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M165 195H286M165 268H239" fill="none" stroke="url(#color)" stroke-width="37" stroke-linecap="round"/>
+    <path d="M393 47Q398 39 403 47L415 84Q419 98 434 103L470 115Q479 120 470 125L434 137Q420 142 415 156L403 193Q398 202 393 193L381 156Q377 142 362 137L326 125Q317 120 326 115L362 103Q377 98 381 84Z" fill="url(#color)"/>
+</svg>

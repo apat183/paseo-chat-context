@@ -1,0 +1,13 @@
+{
+  "id": "chat-context",
+  "name": "Chat Context",
+  "requirements": {
+    "paseo": ">=0.21.1"
+  },
+  "description": "Pick up a chat where you left off with its original objective, recent progress and open questions.",
+  "icon": "assets/icon.png",
+  "media": [
+    "assets/context.png",
+    "assets/sidebar.png"
+  ]
+}

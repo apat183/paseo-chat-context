@@ -1,0 +1,44 @@
+{
+  "name": "paseo-chat-context",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "@getpaseo/plugin": "0.21.1",
+    "@getpaseo/client": "0.21.1",
+    "@types/node": "22",
+    "@types/react": "~19.2.0",
+    "react": "19.1.0",
+    "react-native": "0.81.5",
+    "typescript": "~5.9.3",
+    "zod": "^4.4.3"
+  },
+  "license": "MIT",
+  "description": "Pick up a chat where you left off with its original objective, recent progress and open questions.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/apat183/paseo-chat-context.git"
+  },
+  "keywords": [
+    "paseo",
+    "paseo-plugin",
+    "chat-context"
+  ],
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "files": [
+    "paseo-plugin.json",
+    "OVERVIEW.md",
+    "index.client.tsx",
+    "index.server.ts",
+    "assets/",
+    "client/",
+    "server/",
+    "shared/"
+  ]
+}
