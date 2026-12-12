@@ -24,7 +24,7 @@ Other versions and providers, including Codex, are unavailable for generating su
 ## Get your first summary
 
 ```sh
-paseo plugin add git:apat183/paseo-chat-context --ref v1.0.0
+paseo plugin add git:apat183/paseo-chat-context --ref v1.0.1
 paseo plugin ls chat-context
 ```
 
@@ -55,7 +55,7 @@ Set **Open Context in** separately on each device. **Dialog** opens over the cha
 
 ## Updates and removal
 
-Review the [release notes](CHANGELOG.md) before updating. To switch to a specific release, replace `v1.0.0` in `paseo plugin update chat-context --ref v1.0.0` with its tag. To stop the plugin, run `paseo plugin disable chat-context`. Settings and saved cards persist. Clear the saved model first if you want generation to stay off after re-enabling.
+Review the [release notes](CHANGELOG.md) before updating. To switch to a specific release, replace `v1.0.1` in `paseo plugin update chat-context --ref v1.0.1` with its tag. To stop the plugin, run `paseo plugin disable chat-context`. Settings and saved cards persist. Clear the saved model first if you want generation to stay off after re-enabling.
 
 ## Development
 

@@ -52,8 +52,8 @@ test("a provider with a failed model lookup stays visible alongside healthy prov
       throw new Error("no connection");
     },
   ]) {
-    const api = { providers: { snapshot: async () => ({ entries: [...source, missing] }), listModels } };
-    const result = await discover(api as unknown as import("@getpaseo/client").PaseoApi, "missing");
+    const api = { providers: { refresh: async () => {}, snapshot: async () => ({ entries: [...source, missing] }), listModels } };
+    const result = await discover(api, "missing");
     assert.equal(result.at(-1)?.status, "unavailable");
     assert.equal(result[0].models[0].id, "org/mini");
   }

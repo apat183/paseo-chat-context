@@ -1,6 +1,5 @@
 import { createHash, randomUUID } from "node:crypto";
-import type { PaseoApi } from "@getpaseo/client";
-import type { PluginSettingsState } from "@getpaseo/plugin/server";
+import type { PluginHandlerContext, PluginSettingsState } from "@getpaseo/plugin/server";
 import { Card, readCard, recordKey, Saved } from "../shared/card.ts";
 import { discover, type Choice } from "../shared/catalogue.ts";
 import { choiceProblem, generation } from "../shared/settings.ts";
@@ -8,7 +7,7 @@ import { readHistory } from "./history.ts";
 import { promptFor } from "./prompt.ts";
 
 export type Job = {
-  api: PaseoApi;
+  api: PluginHandlerContext["paseo"];
   agentId: string;
   expected: string | null;
   revision: string;

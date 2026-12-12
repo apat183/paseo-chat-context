@@ -1,7 +1,6 @@
-import type { PaseoApi } from "@getpaseo/client";
 import { schedule, eligible, interactive, liveTimers } from "./server/schedule.ts";
 import { readCard, recordKey } from "./shared/card.ts";
-import type { PluginServerContext } from "@getpaseo/plugin/server";
+import type { PluginHandlerContext, PluginServerContext } from "@getpaseo/plugin/server";
 import { generation } from "./shared/settings.ts";
 import { generate, supported } from "./server/helper.ts";
 import { statuses } from "./server/status.ts";
@@ -44,7 +43,7 @@ export function install(server: PluginServerContext, runner: Pick<Dependencies, 
     live.cancel(id);
     queue.cancelWhere((job) => job.agentId === id && !!job.event?.progress);
   }
-  function follow(id: string, turnId: string | null, api: PaseoApi, startedAt = Date.now()) {
+  function follow(id: string, turnId: string | null, api: PluginHandlerContext["paseo"], startedAt = Date.now()) {
     if (stopped || runs.has(id)) return;
     const progress: { fingerprint?: string } = {};
     runs.set(id, progress);

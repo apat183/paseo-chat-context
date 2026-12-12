@@ -1,6 +1,8 @@
-import type { PaseoAgentHandle } from "@getpaseo/client";
+import type { PluginHandlerContext } from "@getpaseo/plugin/server";
 import { readCard, recordKey } from "../shared/card.ts";
 import { invalidates } from "./history.ts";
+
+type PaseoAgentHandle = ReturnType<PluginHandlerContext["paseo"]["agents"]["ref"]>;
 
 // Metadata patches have no compare-and-swap. Archive and invalidation must run
 // behind any patch already in progress for this chat.

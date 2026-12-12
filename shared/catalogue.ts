@@ -1,5 +1,3 @@
-import type { PaseoApi } from "@getpaseo/client";
-
 type Model = { id: string; label: string; isSelectable?: boolean };
 type Entry = {
   provider: string;
@@ -9,6 +7,15 @@ type Entry = {
   status: string;
   models?: Model[];
   shownModels?: string[];
+};
+
+// Shared by the client and server bundles. Only the provider reader is needed here.
+type ProviderReader = {
+  providers: {
+    refresh(): Promise<unknown>;
+    snapshot(): Promise<{ entries: Entry[] }>;
+    listModels(provider: string): Promise<{ models?: Model[]; error?: unknown }>;
+  };
 };
 
 export function catalogue(entries: Entry[]) {
@@ -43,7 +50,7 @@ export function findChoice(list: Catalogue, choice: Choice) {
   return list.find((p) => p.provider === choice.providerId)?.models.find((m) => m.id === choice.modelId);
 }
 
-export async function discover(api: PaseoApi, providerId?: string, refresh = false) {
+export async function discover(api: ProviderReader, providerId?: string, refresh = false) {
   if (refresh) await api.providers.refresh();
   const { entries } = await api.providers.snapshot();
   const selected = entries.find((p) => p.enabled !== false && p.provider === providerId);
